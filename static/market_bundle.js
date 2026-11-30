@@ -1,5 +1,5 @@
 module.exports = {
-  "updateTime": "2026-11-29T19:29:34.467585",
+  "updateTime": "2026-11-30T01:33:42.993284",
   "source": "cngold_bank_page+jijinhao_quote+eastmoney_fund_nav+cngold_precious_spot",
   "bankGoldList": [
     {
@@ -66,39 +66,30 @@ module.exports = {
       "id": 7
     },
     {
-      "name": "金银街 投资银条",
-      "price": "9.19元/克",
-      "change": 0.32,
-      "changePercent": 3.61,
-      "status": "交易中",
-      "quoteDate": "2026-11-27",
-      "id": 8
-    },
-    {
       "name": "中钞国鼎 中钞国鼎基准银价",
-      "price": "9.35元/克",
-      "change": 0.46,
-      "changePercent": 5.17,
+      "price": "9.57元/克",
+      "change": 0.22,
+      "changePercent": 2.35,
       "status": "交易中",
-      "quoteDate": "2026-11-28",
+      "quoteDate": "2026-11-30",
       "id": 10
     },
     {
       "name": "斯尔沃银器 斯尔沃银器白银基价",
-      "price": "9.35元/克",
-      "change": 0.45,
-      "changePercent": 5.06,
+      "price": "9.58元/克",
+      "change": 0.23,
+      "changePercent": 2.46,
       "status": "交易中",
-      "quoteDate": "2026-11-28",
+      "quoteDate": "2026-11-30",
       "id": 11
     },
     {
       "name": "天乙银饰 天乙银饰今日银价",
-      "price": "9.35元/克",
-      "change": 0.46,
-      "changePercent": 5.17,
+      "price": "9.59元/克",
+      "change": 0.24,
+      "changePercent": 2.57,
       "status": "交易中",
-      "quoteDate": "2026-11-28",
+      "quoteDate": "2026-11-30",
       "id": 12
     }
   ],
@@ -116,13 +107,6 @@ module.exports = {
       "date": "2026-11-28",
       "type": "brand",
       "id": 2
-    },
-    {
-      "name": "周生生 周生生金条",
-      "price": "963.00元/克",
-      "date": "2026-11-28",
-      "type": "brand",
-      "id": 3
     },
     {
       "name": "六福 六福金条",
@@ -146,25 +130,11 @@ module.exports = {
       "id": 6
     },
     {
-      "name": "高赛尔 高赛尔金条",
-      "price": "792.00元/克",
-      "date": "2026-11-27",
-      "type": "brand",
-      "id": 7
-    },
-    {
       "name": "百泰 百泰金条",
       "price": "890.00元/克",
       "date": "2026-11-27",
       "type": "brand",
       "id": 8
-    },
-    {
-      "name": "金银街 金银街投资金条",
-      "price": "1043.00元/克",
-      "date": "2026-11-27",
-      "type": "brand",
-      "id": 9
     }
   ],
   "fundList": [
@@ -236,55 +206,59 @@ module.exports = {
   "metalPrices": {
     "gold": {
       "name": "黄金",
-      "price": "3652.93",
-      "change": "82.11",
-      "changePercent": "2.30%",
+      "price": "3683.32",
+      "change": "30.39",
+      "changePercent": "0.83%",
       "unit": "美元/盎司"
     },
     "silver": {
       "name": "白银",
-      "price": "43.67",
-      "change": "2.15",
-      "changePercent": "5.17%",
+      "price": "44.20",
+      "change": "0.53",
+      "changePercent": "1.21%",
       "unit": "美元/盎司"
     },
     "platinum": {
       "name": "铂金",
-      "price": "1325.65",
-      "change": "35.43",
-      "changePercent": "2.75%",
+      "price": "1349.95",
+      "change": "24.30",
+      "changePercent": "1.83%",
       "unit": "美元/盎司"
     },
     "palladium": {
       "name": "钯金",
-      "price": "862.47",
-      "change": "1.33",
-      "changePercent": "0.15%",
+      "price": "881.36",
+      "change": "18.89",
+      "changePercent": "2.19%",
       "unit": "美元/盎司"
     }
   },
   "priceData": {
     "domestic": {
-      "price": "780.14",
-      "change": "4.36",
-      "changePercent": "0.56%",
+      "price": "789.50",
+      "change": "13.72",
+      "changePercent": "1.77%",
       "unit": "元/克"
     },
     "international": {
-      "price": "3652.93",
-      "change": "82.11",
-      "changePercent": "2.30%",
+      "price": "3683.32",
+      "change": "30.39",
+      "changePercent": "0.83%",
       "unit": "美元/盎司"
     },
     "au9999": {
-      "price": "780.14",
-      "change": "4.36",
-      "changePercent": "0.56%",
+      "price": "789.50",
+      "change": "13.72",
+      "changePercent": "1.77%",
       "unit": "元/克"
     }
   },
   "metalSpotUpdateTime": "2026-11-30",
   "au9999History": [
+    {
+      "date": "2026-11-16",
+      "price": 829.75
+    },
     {
       "date": "2026-11-17",
       "price": 832.0
@@ -320,10 +294,6 @@ module.exports = {
     {
       "date": "2026-11-27",
       "price": 783.48
-    },
-    {
-      "date": "2026-11-30",
-      "price": 780.14
     }
   ]
 };
