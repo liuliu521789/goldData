@@ -5,7 +5,7 @@ module.exports = {
     "change": "30.39",
     "changePercent": "0.83%",
     "unit": "美元/盎司",
-    "updateTime": "2026-11-30T01:33:43.178978",
+    "updateTime": "2026-11-30T10:59:59.435486",
     "source": "cngold_jijinhao"
   },
   "silver": {
@@ -14,7 +14,7 @@ module.exports = {
     "change": "0.53",
     "changePercent": "1.21%",
     "unit": "美元/盎司",
-    "updateTime": "2026-11-30T01:33:43.178987",
+    "updateTime": "2026-11-30T10:59:59.435493",
     "source": "cngold_jijinhao"
   },
   "platinum": {
@@ -23,7 +23,7 @@ module.exports = {
     "change": "24.30",
     "changePercent": "1.83%",
     "unit": "美元/盎司",
-    "updateTime": "2026-11-30T01:33:43.178989",
+    "updateTime": "2026-11-30T10:59:59.435494",
     "source": "cngold_jijinhao"
   },
   "palladium": {
@@ -32,7 +32,7 @@ module.exports = {
     "change": "18.89",
     "changePercent": "2.19%",
     "unit": "美元/盎司",
-    "updateTime": "2026-11-30T01:33:43.178989",
+    "updateTime": "2026-11-30T10:59:59.435494",
     "source": "cngold_jijinhao"
   },
   "domestic": {
@@ -249,6 +249,6 @@ module.exports = {
       "id": 8
     }
   ],
-  "updateTime": "2026-11-30T01:33:43.183386",
+  "updateTime": "2026-11-30T10:59:59.439849",
   "source": "local-data-aggregator"
 };
