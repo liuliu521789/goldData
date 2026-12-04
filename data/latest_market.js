@@ -1,50 +1,50 @@
 module.exports = {
   "gold": {
     "name": "黄金",
-    "price": "3637.91",
-    "change": "-111.58",
-    "changePercent": "-2.98%",
+    "price": "3762.57",
+    "change": "13.10",
+    "changePercent": "0.35%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-04T08:58:22.068982",
+    "updateTime": "2026-12-04T17:48:36.819084",
     "source": "cngold_jijinhao"
   },
   "silver": {
     "name": "白银",
-    "price": "43.29",
-    "change": "-2.96",
-    "changePercent": "-6.40%",
+    "price": "46.14",
+    "change": "-0.11",
+    "changePercent": "-0.24%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-04T08:58:22.068994",
+    "updateTime": "2026-12-04T17:48:36.819096",
     "source": "cngold_jijinhao"
   },
   "platinum": {
     "name": "铂金",
-    "price": "1321.43",
-    "change": "-36.17",
-    "changePercent": "-2.66%",
+    "price": "1364.40",
+    "change": "6.80",
+    "changePercent": "0.50%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-04T08:58:22.068995",
+    "updateTime": "2026-12-04T17:48:36.819097",
     "source": "cngold_jijinhao"
   },
   "palladium": {
     "name": "钯金",
-    "price": "916.47",
-    "change": "-20.52",
-    "changePercent": "-2.19%",
+    "price": "957.27",
+    "change": "20.27",
+    "changePercent": "2.16%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-04T08:58:22.068996",
+    "updateTime": "2026-12-04T17:48:36.819098",
     "source": "cngold_jijinhao"
   },
   "domestic": {
-    "price": "781.60",
-    "change": "-2.86",
-    "changePercent": "-0.36%",
+    "price": "806.79",
+    "change": "12.90",
+    "changePercent": "1.63%",
     "unit": "元/克"
   },
   "international": {
-    "price": "3637.91",
-    "change": "-111.58",
-    "changePercent": "-2.98%",
+    "price": "3762.57",
+    "change": "13.10",
+    "changePercent": "0.35%",
     "unit": "美元/盎司"
   },
   "bankGoldList": [
@@ -160,66 +160,66 @@ module.exports = {
   "fundList": [
     {
       "name": "天弘上海金ETF联接C",
-      "nav": "1.7822",
-      "yearChange": "-6.19%",
-      "dayChange": "2.13%",
-      "date": "2026-12-03",
+      "nav": "1.7662",
+      "yearChange": "-9.57%",
+      "dayChange": "-0.90%",
+      "date": "2026-12-04",
       "id": 1
     },
     {
       "name": "富国上海金ETF联接C",
-      "nav": "1.6864",
-      "yearChange": "-6.55%",
-      "dayChange": "2.13%",
-      "date": "2026-12-03",
+      "nav": "1.6709",
+      "yearChange": "-9.94%",
+      "dayChange": "-0.92%",
+      "date": "2026-12-04",
       "id": 2
     },
     {
       "name": "广发上海金ETF联接C",
-      "nav": "1.6487",
-      "yearChange": "-6.27%",
-      "dayChange": "2.13%",
-      "date": "2026-12-03",
+      "nav": "1.6339",
+      "yearChange": "-9.62%",
+      "dayChange": "-0.90%",
+      "date": "2026-12-04",
       "id": 3
     },
     {
       "name": "华安黄金ETF联接C",
-      "nav": "2.6367",
-      "yearChange": "-6.54%",
-      "dayChange": "1.58%",
-      "date": "2026-12-03",
+      "nav": "2.6281",
+      "yearChange": "-9.29%",
+      "dayChange": "-0.33%",
+      "date": "2026-12-04",
       "id": 4
     },
     {
       "name": "博时黄金ETF联接C",
-      "nav": "2.4615",
-      "yearChange": "-6.53%",
-      "dayChange": "1.58%",
-      "date": "2026-12-03",
+      "nav": "2.4539",
+      "yearChange": "-9.22%",
+      "dayChange": "-0.31%",
+      "date": "2026-12-04",
       "id": 5
     },
     {
       "name": "易方达黄金ETF联接C",
-      "nav": "1.3411",
-      "yearChange": "-7.01%",
-      "dayChange": "1.31%",
-      "date": "2026-12-02",
+      "nav": "1.3688",
+      "yearChange": "-4.44%",
+      "dayChange": "2.07%",
+      "date": "2026-12-03",
       "id": 6
     },
     {
       "name": "国泰黄金ETF联接C",
-      "nav": "2.7616",
-      "yearChange": "-6.54%",
-      "dayChange": "1.57%",
-      "date": "2026-12-03",
+      "nav": "2.7520",
+      "yearChange": "-9.33%",
+      "dayChange": "-0.35%",
+      "date": "2026-12-04",
       "id": 7
     },
     {
       "name": "前海开源黄金ETF联接C",
-      "nav": "2.4908",
-      "yearChange": "-6.52%",
-      "dayChange": "1.58%",
-      "date": "2026-12-03",
+      "nav": "2.4826",
+      "yearChange": "-9.28%",
+      "dayChange": "-0.33%",
+      "date": "2026-12-04",
       "id": 8
     }
   ],
@@ -286,15 +286,8 @@ module.exports = {
       "date": "2026-12-04",
       "type": "brand",
       "id": 9
-    },
-    {
-      "name": "富艺珠宝 富艺珠宝投资金条",
-      "price": "989.00元/克",
-      "date": "2026-12-04",
-      "type": "brand",
-      "id": 10
     }
   ],
-  "updateTime": "2026-12-04T08:58:22.074692",
+  "updateTime": "2026-12-04T17:48:36.823572",
   "source": "local-data-aggregator"
 };
