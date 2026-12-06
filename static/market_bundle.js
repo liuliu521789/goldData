@@ -1,5 +1,5 @@
 module.exports = {
-  "updateTime": "2026-12-06T05:43:32.961769",
+  "updateTime": "2026-12-06T15:12:12.957765",
   "source": "cngold_bank_page+jijinhao_quote+eastmoney_fund_nav+cngold_precious_spot",
   "bankGoldList": [
     {
