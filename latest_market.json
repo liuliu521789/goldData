@@ -5,7 +5,7 @@
     "change": "33.27",
     "changePercent": "0.89%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-06T05:43:33.230301",
+    "updateTime": "2026-12-06T15:12:13.258251",
     "source": "cngold_jijinhao"
   },
   "silver": {
@@ -14,7 +14,7 @@
     "change": "-0.01",
     "changePercent": "-0.02%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-06T05:43:33.230309",
+    "updateTime": "2026-12-06T15:12:13.258261",
     "source": "cngold_jijinhao"
   },
   "platinum": {
@@ -23,7 +23,7 @@
     "change": "10.00",
     "changePercent": "0.74%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-06T05:43:33.230311",
+    "updateTime": "2026-12-06T15:12:13.258263",
     "source": "cngold_jijinhao"
   },
   "palladium": {
@@ -32,7 +32,7 @@
     "change": "18.25",
     "changePercent": "1.95%",
     "unit": "美元/盎司",
-    "updateTime": "2026-12-06T05:43:33.230312",
+    "updateTime": "2026-12-06T15:12:13.258264",
     "source": "cngold_jijinhao"
   },
   "domestic": {
@@ -279,6 +279,6 @@
       "id": 9
     }
   ],
-  "updateTime": "2026-12-06T05:43:33.235790",
+  "updateTime": "2026-12-06T15:12:13.265778",
   "source": "local-data-aggregator"
 }
