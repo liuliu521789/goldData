@@ -1,170 +1,138 @@
 module.exports = {
-  "updateTime": "2026-12-06T22:26:23.064164",
+  "updateTime": "2026-12-07T03:43:11.969894",
   "source": "cngold_bank_page+jijinhao_quote+eastmoney_fund_nav+cngold_precious_spot",
   "bankGoldList": [
     {
       "name": "建设银行 建设银行龙鼎金条",
-      "price": "830.50元/克",
-      "change": 15.3,
-      "changePercent": 1.88,
+      "price": "824.90元/克",
+      "change": -5.6,
+      "changePercent": -0.67,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 1
     },
     {
       "name": "工商银行 工商银行如意金条",
-      "price": "830.15元/克",
-      "change": 12.88,
-      "changePercent": 1.58,
+      "price": "825.62元/克",
+      "change": -4.53,
+      "changePercent": -0.55,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 2
     },
     {
-      "name": "农业银行 农业银行传世之宝金条",
-      "price": "830.32元/克",
-      "change": 14.31,
-      "changePercent": 1.75,
-      "status": "交易中",
-      "quoteDate": "2026-12-05",
-      "id": 3
-    },
-    {
       "name": "平安银行 和谐平安金条",
-      "price": "800.70元/克",
-      "change": -18.1,
-      "changePercent": -2.21,
+      "price": "828.80元/克",
+      "change": 28.1,
+      "changePercent": 3.51,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 4
     },
     {
       "name": "浦发银行 浦发银行投资金条",
-      "price": "830.00元/克",
-      "change": 0.0,
-      "changePercent": 0.0,
+      "price": "838.00元/克",
+      "change": 8.0,
+      "changePercent": 0.96,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 5
     },
     {
       "name": "上海黄金交易所 上海黄金交易所金条",
-      "price": "798.00元/克",
-      "change": 10.9,
-      "changePercent": 1.38,
+      "price": "807.50元/克",
+      "change": 9.5,
+      "changePercent": 1.19,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 6
     },
     {
       "name": "中国黄金 中国黄金投资金条",
-      "price": "825.50元/克",
-      "change": 27.33,
-      "changePercent": 3.42,
+      "price": "815.90元/克",
+      "change": -9.6,
+      "changePercent": -1.16,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 7
     },
     {
-      "name": "金银街 投资银条",
-      "price": "10.15元/克",
-      "change": 0.11,
-      "changePercent": 1.1,
-      "status": "交易中",
-      "quoteDate": "2026-12-04",
-      "id": 8
-    },
-    {
       "name": "中钞国鼎 中钞国鼎基准银价",
-      "price": "9.93元/克",
-      "change": 0.07,
-      "changePercent": 0.71,
+      "price": "9.95元/克",
+      "change": 0.02,
+      "changePercent": 0.2,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 10
     },
     {
       "name": "斯尔沃银器 斯尔沃银器白银基价",
-      "price": "9.93元/克",
-      "change": 0.08,
-      "changePercent": 0.81,
+      "price": "9.96元/克",
+      "change": 0.03,
+      "changePercent": 0.3,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 11
     },
     {
       "name": "天乙银饰 天乙银饰今日银价",
-      "price": "9.93元/克",
-      "change": 0.07,
-      "changePercent": 0.71,
+      "price": "9.97元/克",
+      "change": 0.04,
+      "changePercent": 0.4,
       "status": "交易中",
-      "quoteDate": "2026-12-05",
+      "quoteDate": "2026-12-07",
       "id": 12
     }
   ],
   "storeList": [
     {
       "name": "周大福 周大福金条",
-      "price": "1003.00元/克",
-      "date": "2026-12-05",
+      "price": "997.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 1
     },
     {
       "name": "周六福 周六福金条",
-      "price": "998.00元/克",
-      "date": "2026-12-05",
+      "price": "992.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 2
     },
     {
       "name": "周生生 周生生金条",
-      "price": "1003.00元/克",
-      "date": "2026-12-05",
+      "price": "1000.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 3
     },
     {
       "name": "六福 六福金条",
-      "price": "1001.00元/克",
-      "date": "2026-12-05",
+      "price": "995.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 4
     },
     {
       "name": "菜百 菜百饰品金条",
-      "price": "1005.00元/克",
-      "date": "2026-12-05",
+      "price": "1010.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 5
     },
     {
-      "name": "老庙 老庙金条",
-      "price": "961.00元/克",
-      "date": "2026-12-05",
-      "type": "brand",
-      "id": 6
-    },
-    {
       "name": "高赛尔 高赛尔金条",
-      "price": "804.00元/克",
-      "date": "2026-12-04",
+      "price": "821.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 7
     },
     {
       "name": "百泰 百泰金条",
-      "price": "946.00元/克",
-      "date": "2026-12-04",
+      "price": "957.00元/克",
+      "date": "2026-12-07",
       "type": "brand",
       "id": 8
-    },
-    {
-      "name": "金银街 金银街投资金条",
-      "price": "1098.00元/克",
-      "date": "2026-12-04",
-      "type": "brand",
-      "id": 9
     }
   ],
   "fundList": [
@@ -236,55 +204,59 @@ module.exports = {
   "metalPrices": {
     "gold": {
       "name": "黄金",
-      "price": "3782.76",
-      "change": "33.27",
-      "changePercent": "0.89%",
+      "price": "3765.07",
+      "change": "-17.69",
+      "changePercent": "-0.47%",
       "unit": "美元/盎司"
     },
     "silver": {
       "name": "白银",
-      "price": "46.24",
-      "change": "-0.01",
-      "changePercent": "-0.02%",
+      "price": "45.84",
+      "change": "-0.40",
+      "changePercent": "-0.87%",
       "unit": "美元/盎司"
     },
     "platinum": {
       "name": "铂金",
-      "price": "1367.60",
-      "change": "10.00",
-      "changePercent": "0.74%",
+      "price": "1390.80",
+      "change": "23.20",
+      "changePercent": "1.70%",
       "unit": "美元/盎司"
     },
     "palladium": {
       "name": "钯金",
-      "price": "955.25",
-      "change": "18.25",
-      "changePercent": "1.95%",
+      "price": "959.58",
+      "change": "4.33",
+      "changePercent": "0.45%",
       "unit": "美元/盎司"
     }
   },
   "priceData": {
     "domestic": {
-      "price": "806.00",
-      "change": "12.11",
-      "changePercent": "1.53%",
+      "price": "808.15",
+      "change": "14.27",
+      "changePercent": "1.80%",
       "unit": "元/克"
     },
     "international": {
-      "price": "3782.76",
-      "change": "33.27",
-      "changePercent": "0.89%",
+      "price": "3765.07",
+      "change": "-17.69",
+      "changePercent": "-0.47%",
       "unit": "美元/盎司"
     },
     "au9999": {
-      "price": "806.00",
-      "change": "12.11",
-      "changePercent": "1.53%",
+      "price": "808.15",
+      "change": "14.27",
+      "changePercent": "1.80%",
       "unit": "元/克"
     }
   },
   "metalSpotUpdateTime": "2026-12-07",
   "au9999History": [
+    {
+      "date": "2026-11-23",
+      "price": 779.5
+    },
     {
       "date": "2026-11-24",
       "price": 777.25
@@ -320,10 +292,6 @@ module.exports = {
     {
       "date": "2026-12-04",
       "price": 781.6
-    },
-    {
-      "date": "2026-12-07",
-      "price": 806.0
     }
   ]
 };
